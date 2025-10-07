@@ -19,13 +19,35 @@ This repository contains the **frontend** of the Flower Glossary mobile app.
 
 ---
 
-## App design
+## App Design
 
-<img src="image-3.png" alt="Flower App Screenshot" height="400">
-<img src="image-5.png" alt="Flower App Screenshot" height="400">
-<img src="image-1.png" alt="Flower App Screenshot" height="400">
-<img src="image-2.png" alt="Flower App Screenshot" height="400">
+> The offline and online mode is shown my the color of the symbol at the top-right corner of the app.
+>
+> - RED -> OFFLINE
+> - GRREN -> ONLINE
 
+<table>
+  <tr>
+    <td align="center">
+      <img src="image-3.png" alt="Show Flowers (Online Mode)" height="200"><br>
+      <sub>Show Flowers (Online Mode)</sub>
+    </td>
+    <td align="center"> 
+      <img src="image-5.png" alt="Show Flower (Offline Mode)" height="200"><br>
+      <sub>Show Flower (Offline Mode)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="image-1.png" alt="Add Flower" height="200"><br>
+      <sub>Add Flower</sub>
+    </td>
+    <td align="center">
+      <img src="image-2.png" alt="Update Flower" height="200"><br>
+      <sub>Update Flower</sub>
+    </td>
+  </tr>
+</table>
 ---
 
 ## Features (Frontend Only)
