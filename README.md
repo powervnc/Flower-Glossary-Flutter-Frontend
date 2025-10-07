@@ -26,28 +26,35 @@ This repository contains the **frontend** of the Flower Glossary mobile app.
 > - RED -> OFFLINE
 > - GRREN -> ONLINE
 
-<table>
+<table align="center">
   <tr>
     <td align="center">
-      <img src="image-3.png" alt="Show Flowers (Online Mode)" height="200"><br>
+      <img src="image-3.png" alt="Show Flowers (Online Mode)" width="300"><br>
       <sub>Show Flowers (Online Mode)</sub>
     </td>
     <td align="center"> 
-      <img src="image-5.png" alt="Show Flower (Offline Mode)" height="200"><br>
+      <img src="image-5.png" alt="Show Flower (Offline Mode)" width="300"><br>
       <sub>Show Flower (Offline Mode)</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="image-1.png" alt="Add Flower" height="200"><br>
+      <img src="image-1.png" alt="Add Flower" width="300"><br>
       <sub>Add Flower</sub>
     </td>
     <td align="center">
-      <img src="image-2.png" alt="Update Flower" height="200"><br>
+      <img src="image-2.png" alt="Update Flower" width="300"><br>
       <sub>Update Flower</sub>
     </td>
   </tr>
+  <tr align="ceneter">
+    <td align="center" colspan="2">
+      <img src="image-6.png" alt="Delete Flower" width="300"><br>
+      <sub>Delete Flower</sub>
+    </td>
+  </tr>
 </table>
+
 ---
 
 ## Features (Frontend Only)
