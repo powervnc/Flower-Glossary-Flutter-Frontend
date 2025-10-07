@@ -2,7 +2,7 @@
 # 🌸 Flower Glossary: Mobile App (Frontend)
 
 **Technologies Used:**  
-Flutter | WebSockets | SQLite (sqflite)
+Flutter | WebSockets |  Provider | SQLite (sqflite)
 
 ---
 
