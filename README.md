@@ -92,7 +92,7 @@ This repository contains the **frontend** of the Flower Glossary mobile app.
 ## Backend Repository
 
 The backend for this app is stored in a **separate repository**:  
-[Flower Glossary Backend](https://github.com/yourusername/flower-glossary-backend)  
+[Flower Glossary Backend](https://github.com/powervnc/flower-glossary-springboot-backend)  
 
 - Clone both repositories to run the full application.  
 
